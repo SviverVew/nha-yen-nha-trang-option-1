@@ -1,0 +1,259 @@
+.footer{
+
+    background:#5a3213;
+
+    color:#efe5d6;
+
+    padding:70px 0 30px;
+
+}
+
+.footer h5{
+
+    color:#f5bf17;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.footer-logo h4{
+
+    color:#f5bf17;
+
+    letter-spacing:2px;
+
+    margin:0;
+
+}
+
+.footer-logo h1{
+
+    color:#f5bf17;
+
+    font-weight:700;
+
+    letter-spacing:5px;
+
+    margin:5px 0;
+
+}
+
+.footer-logo small{
+
+    color:#d2b47c;
+
+    letter-spacing:4px;
+
+}
+
+.footer-text{
+
+    color:#e4d7c7;
+
+    line-height:1.9;
+
+}
+
+.footer-link{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer-link li{
+
+    margin-bottom:18px;
+
+    color:#efe5d6;
+
+    line-height:1.8;
+
+}
+
+.footer-link a{
+
+    color:#efe5d6;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-link a:hover{
+
+    color:#f5bf17;
+
+}
+
+.footer-link i{
+
+    color:#f5bf17;
+
+    margin-right:8px;
+
+}
+
+.footer p{
+
+    color:#efe5d6;
+
+}
+
+.footer p a{
+
+    color:#efe5d6;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:30px;
+
+}
+
+.footer-social a{
+
+    width:42px;
+
+    height:42px;
+
+    border:1px solid rgba(255,255,255,.4);
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-social a:hover{
+
+    background:#f5bf17;
+
+    color:#5a3213;
+
+    border-color:#f5bf17;
+
+}
+
+.newsletter{
+
+    display:flex;
+
+    margin-top:20px;
+
+}
+
+.newsletter input{
+
+    flex:1;
+
+    background:#6b4325;
+
+    border:none;
+
+    padding:12px 18px;
+
+    color:white;
+
+    border-radius:8px 0 0 8px;
+
+    outline:none;
+
+}
+
+.newsletter input::placeholder{
+
+    color:#d8c4b1;
+
+}
+
+.newsletter button{
+
+    border:none;
+
+    background:#f5bf17;
+
+    color:#4b2c11;
+
+    padding:0 25px;
+
+    border-radius:0 8px 8px 0;
+
+    font-weight:700;
+
+}
+
+.footer hr{
+
+    margin:50px 0 25px;
+
+    border-color:rgba(255,255,255,.15);
+
+}
+
+.copyright{
+
+    color:#cbb59f;
+
+    font-size:14px;
+
+}
+
+@media (max-width:992px){
+
+.footer{
+
+text-align:center;
+
+}
+
+.footer-social{
+
+justify-content:center;
+
+}
+
+.newsletter{
+
+flex-direction:column;
+
+}
+
+.newsletter input{
+
+border-radius:8px;
+
+margin-bottom:10px;
+
+}
+
+.newsletter button{
+
+border-radius:8px;
+
+padding:12px;
+
+}
+
+}
